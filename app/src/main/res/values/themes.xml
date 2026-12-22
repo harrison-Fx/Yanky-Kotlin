@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 harrison-Fx -->
+<resources>
+    <!-- DayNight, so the web page's prefers-color-scheme follows the phone's light/dark mode (the plain Material.Light theme always said "light"). -->
+    <style name="Theme.Yanky" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

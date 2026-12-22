@@ -1,0 +1,352 @@
+{
+ "v": 1,
+ "app": {
+  "name": "Yanky",
+  "version": "@VERSION@",
+  "licence": "GPL-3.0-or-later",
+  "text_id": "GPL-3.0-or-later",
+  "copyright": "Copyright (C) 2026 harrison-Fx",
+  "source": "https://github.com/harrison-Fx/Yanky-Kotlin",
+  "tag": "v@VERSION@",
+  "note": "Yanky is free software under the GNU General Public License, version 3 or (at your option) any later version. It comes with no warranty. The complete source code of this version is at the address above, under the tag shown."
+ },
+ "groups": [
+  {
+   "id": "engine",
+   "name": "Download engine"
+  },
+  {
+   "id": "media",
+   "name": "Media tools"
+  },
+  {
+   "id": "python",
+   "name": "Python parts"
+  },
+  {
+   "id": "jvm",
+   "name": "Android and Kotlin libraries"
+  }
+ ],
+ "items": [
+  {
+   "id": "youtubedl-android-next",
+   "name": "youtubedl-android-next",
+   "version": "1.5.0",
+   "licence": "GPL-3.0",
+   "text_id": "GPL-3.0-or-later",
+   "url": "https://github.com/hussain-najeb/youtubedl-android-next",
+   "group": "engine",
+   "note": "Fork of youtubedl-android by yausername (GPL-3.0)"
+  },
+  {
+   "id": "yt-dlp",
+   "name": "yt-dlp",
+   "version": "2026.11.04",
+   "licence": "Unlicense",
+   "text_id": "Unlicense",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "group": "engine",
+   "note": "The app can update it at run time"
+  },
+  {
+   "id": "yt-dlp-ejs",
+   "name": "yt-dlp-ejs",
+   "version": "0.8.0",
+   "licence": "Unlicense",
+   "text_id": "Unlicense",
+   "url": "https://github.com/yt-dlp/ejs",
+   "group": "engine",
+   "note": "Bundles meriyah (ISC) and astring (MIT)"
+  },
+  {
+   "id": "quickjs-ng",
+   "name": "QuickJS-ng",
+   "version": "0.18.0",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://github.com/quickjs-ng/quickjs",
+   "group": "engine"
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "version": "3.14",
+   "licence": "PSF-2.0",
+   "text_id": "PSF-2.0",
+   "url": "https://www.python.org",
+   "group": "engine"
+  },
+  {
+   "id": "aria2-next",
+   "name": "Aria2-Next",
+   "version": "3.0.10",
+   "licence": "GPL-2.0",
+   "text_id": "GPL-2.0-only",
+   "url": "https://github.com/AnInsomniacy/aria2-next",
+   "group": "engine",
+   "note": "GPL-2.0 with an OpenSSL linking exception"
+  },
+  {
+   "id": "ffmpeg",
+   "name": "FFmpeg",
+   "version": "9.0.2",
+   "licence": "GPL-3.0-or-later",
+   "text_id": "GPL-3.0-or-later",
+   "url": "https://ffmpeg.org",
+   "group": "media",
+   "note": "Built with --enable-gpl and version 3"
+  },
+  {
+   "id": "x264",
+   "name": "x264",
+   "version": "",
+   "licence": "GPL-2.0-or-later",
+   "text_id": "GPL-2.0-only",
+   "url": "https://www.videolan.org/developers/x264.html",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "x265",
+   "name": "x265",
+   "version": "",
+   "licence": "GPL-2.0-or-later",
+   "text_id": "GPL-2.0-only",
+   "url": "https://www.videolan.org/developers/x265.html",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "lame-libmp3lame",
+   "name": "LAME (libmp3lame)",
+   "version": "",
+   "licence": "LGPL-2.0-or-later",
+   "text_id": "LGPL-2.1-only",
+   "url": "https://lame.sourceforge.io",
+   "group": "media",
+   "note": "Part of the FFmpeg build. The LGPL-2.1 text is shown"
+  },
+  {
+   "id": "opus",
+   "name": "Opus",
+   "version": "",
+   "licence": "BSD-3-Clause",
+   "text_id": "BSD-3-Clause",
+   "url": "https://opus-codec.org",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "libvpx",
+   "name": "libvpx",
+   "version": "",
+   "licence": "BSD-3-Clause",
+   "text_id": "BSD-3-Clause",
+   "url": "https://www.webmproject.org",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "libwebp",
+   "name": "libwebp",
+   "version": "",
+   "licence": "BSD-3-Clause",
+   "text_id": "BSD-3-Clause",
+   "url": "https://www.webmproject.org",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "dav1d",
+   "name": "dav1d",
+   "version": "",
+   "licence": "BSD-2-Clause",
+   "text_id": "BSD-2-Clause",
+   "url": "https://code.videolan.org/videolan/dav1d",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "libxml2",
+   "name": "libxml2",
+   "version": "",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://gitlab.gnome.org/GNOME/libxml2",
+   "group": "media",
+   "note": "Part of the FFmpeg build"
+  },
+  {
+   "id": "mbed-tls",
+   "name": "Mbed TLS",
+   "version": "",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://github.com/Mbed-TLS/mbedtls",
+   "group": "media",
+   "note": "Apache-2.0 OR GPL-2.0-or-later; used under Apache-2.0"
+  },
+  {
+   "id": "curl_cffi",
+   "name": "curl_cffi",
+   "version": "0.17.0",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://github.com/lexiforest/curl_cffi",
+   "group": "python"
+  },
+  {
+   "id": "curl-impersonate",
+   "name": "curl-impersonate",
+   "version": "",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://github.com/lexiforest/curl-impersonate",
+   "group": "python",
+   "note": "Fork used by the library; its bundled C libraries keep their own licences"
+  },
+  {
+   "id": "cffi",
+   "name": "cffi",
+   "version": "2.1.1",
+   "licence": "MIT-0",
+   "text_id": "MIT-0",
+   "url": "https://github.com/python-cffi/cffi",
+   "group": "python"
+  },
+  {
+   "id": "certifi",
+   "name": "certifi",
+   "version": "2026.10.23",
+   "licence": "MPL-2.0",
+   "text_id": "MPL-2.0",
+   "url": "https://github.com/certifi/python-certifi",
+   "group": "python"
+  },
+  {
+   "id": "mutagen",
+   "name": "mutagen",
+   "version": "1.48.1",
+   "licence": "GPL-2.0-or-later",
+   "text_id": "GPL-2.0-only",
+   "url": "https://github.com/quodlibet/mutagen",
+   "group": "python"
+  },
+  {
+   "id": "openssl",
+   "name": "OpenSSL",
+   "version": "3.x",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://www.openssl.org",
+   "group": "python"
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "version": "3.54.1",
+   "licence": "Public domain",
+   "text_id": null,
+   "url": "https://www.sqlite.org",
+   "group": "python",
+   "note": "Public domain"
+  },
+  {
+   "id": "expat",
+   "name": "expat",
+   "version": "2.x",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://libexpat.github.io",
+   "group": "python"
+  },
+  {
+   "id": "xz-utils-liblzma",
+   "name": "XZ Utils (liblzma)",
+   "version": "5.8.4",
+   "licence": "0BSD",
+   "text_id": "0BSD",
+   "url": "https://tukaani.org/xz/",
+   "group": "python",
+   "note": "0BSD / public domain"
+  },
+  {
+   "id": "bzip2",
+   "name": "bzip2",
+   "version": "1.0.8",
+   "licence": "bzip2",
+   "text_id": "bzip2-1.0.6",
+   "url": "https://sourceware.org/bzip2/",
+   "group": "python"
+  },
+  {
+   "id": "zlib",
+   "name": "zlib",
+   "version": "1.x",
+   "licence": "Zlib",
+   "text_id": "Zlib",
+   "url": "https://zlib.net",
+   "group": "python"
+  },
+  {
+   "id": "libffi",
+   "name": "libffi",
+   "version": "3.x",
+   "licence": "MIT",
+   "text_id": "MIT",
+   "url": "https://sourceware.org/libffi/",
+   "group": "python"
+  },
+  {
+   "id": "kotlin-standard-library-and-kotlinx-coroutines",
+   "name": "Kotlin standard library and kotlinx-coroutines",
+   "version": "",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://kotlinlang.org",
+   "group": "jvm",
+   "note": "JetBrains"
+  },
+  {
+   "id": "androidx-libraries",
+   "name": "AndroidX libraries",
+   "version": "",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://developer.android.com/jetpack/androidx",
+   "group": "jvm",
+   "note": "core, annotation, collection, lifecycle, profileinstaller, startup and others"
+  },
+  {
+   "id": "jackson",
+   "name": "Jackson",
+   "version": "2.23",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://github.com/FasterXML/jackson",
+   "group": "jvm",
+   "note": "databind, core, annotations"
+  },
+  {
+   "id": "apache-commons",
+   "name": "Apache Commons",
+   "version": "",
+   "licence": "Apache-2.0",
+   "text_id": "Apache-2.0",
+   "url": "https://commons.apache.org",
+   "group": "jvm",
+   "note": "io, codec, compress, lang3"
+  },
+  {
+   "id": "xz-for-java",
+   "name": "XZ for Java",
+   "version": "1.10",
+   "licence": "0BSD",
+   "text_id": "0BSD",
+   "url": "https://tukaani.org/xz/java.html",
+   "group": "jvm",
+   "note": "0BSD / public domain"
+  }
+ ]
+}
